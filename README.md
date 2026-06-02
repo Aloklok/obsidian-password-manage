@@ -13,7 +13,7 @@ Personal account & password management system built with Obsidian, featuring **e
 
 ## Preview
 
-![Dashboard Preview](Pasted%20image%2020260603003041.png)
+![Dashboard Preview](Pasted%20image%2020260603000939.png)
 
 > For detailed usage instructions, see [USAGE.md](USAGE.md).
 

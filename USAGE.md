@@ -42,8 +42,6 @@ Open `🔐 Password Vault.md`, place your cursor under a category (e.g. `### ☁
 1. Hover over an account to see its details, click the copy button to copy
 2. Click the account name to jump to `🔐 Password Vault.md` for editing
 
-![Dashboard](Pasted%20image%2020260603003041.png)
-
 ### 3. Enable Password Protection
 
 Password protection is disabled by default.
@@ -75,6 +73,8 @@ tags: account/database    ← Required tag
 ### 5. Dashboard Parameters
 
 Edit the top of `📈 Account Dashboard.md` to adjust:
+
+![Dashboard Parameters](Pasted%20image%2020260603003041.png)
 
 | Parameter | Field | Default | Description |
 |-----------|-------|---------|-------------|
