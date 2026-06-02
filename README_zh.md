@@ -26,7 +26,7 @@
 ├── .obsidian/               ← 插件和配置
 ├── copy-password-buttons.js ← 密码隐藏与复制的脚本
 ├── _templates/
-│   └── 账号片段.md           ← 新增账号的模板
+│   └── account-snippet.md           ← 新增账号的模板
 ├── 📈 账号看板.md            ← 看板入口
 └── 🔐 密码库.md              ← 账号密码源文件
 ```

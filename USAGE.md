@@ -9,7 +9,7 @@ YourVault/
 ├── .obsidian/               ← Plugins & configs
 ├── copy-password-buttons.js ← Password hiding & copy script
 ├── _templates/
-│   └── 账号片段.md           ← Account template
+│   └── account-snippet.md           ← Account template
 ├── 📈 Account Dashboard.md  ← Dashboard entry
 └── 🔐 Password Vault.md     ← Password vault source
 ```
@@ -28,7 +28,7 @@ YourVault/
 
 ### 1. Add Accounts
 
-Open `🔐 Password Vault.md`, place your cursor under a category (e.g. `### ☁️Core & Cloud Services`), press `Cmd + M` (Mac) / `Ctrl + M` (Windows), select `账号片段` from the popup and press Enter:
+Open `🔐 Password Vault.md`, place your cursor under a category (e.g. `### ☁️Core & Cloud Services`), press `Cmd + M` (Mac) / `Ctrl + M` (Windows), select `account-snippet` from the popup and press Enter:
 
 ```
 ##### Account Name

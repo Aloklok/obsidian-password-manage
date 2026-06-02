@@ -26,7 +26,7 @@ YourVault/
 ├── .obsidian/               ← Plugins & configs
 ├── copy-password-buttons.js ← Password hiding & copy script
 ├── _templates/
-│   └── 账号片段.md           ← Account template
+│   └── account-snippet.md           ← Account template
 ├── 📈 Account Dashboard.md  ← Dashboard entry
 └── 🔐 Password Vault.md     ← Password vault source
 ```
