@@ -10,8 +10,8 @@
 ├── copy-password-buttons.js ← 密码隐藏与复制的脚本
 ├── _templates/
 │   └── account-snippet.md           ← 新增账号的模板
-├── 📈 账号看板.md            ← 看板入口
-└── 🔐 密码库.md              ← 账号密码源文件（带 #account/database 标签）
+├── 📈 Account Dashboard.md  ← 看板入口
+└── 🔐 Password Vault.md     ← 账号密码源文件（带 #account/database 标签）
 ```
 
 > [!tip] 找不到 .obsidian 文件夹？
@@ -28,7 +28,7 @@
 
 ### 一、填写账户密码
 
-打开 `🔐 密码库.md`，在某一分类下（如 `### ☁️核心与云服务`），按 `Cmd + M`，系统会弹出模板选择框，在列表中选择 `account-snippet` 后回车，自动填入：
+打开 `🔐 Password Vault.md`，在某一分类下（如 `### ☁️Core & Cloud Services`），按 `Cmd + M`，系统会弹出模板选择框，在列表中选择 `account-snippet` 后回车，自动填入：
 
 ```
 ##### Account Name
@@ -37,10 +37,10 @@
 - Note:
 ```
 
-### 二、查看账号看板
+### 二、查看 Account Dashboard
 
 1. 鼠标 hover 账号，自动显示账户密码框，点击复制按钮进行复制
-2. 鼠标点击该账号，则可跳转到 `🔐 密码库.md` 进行编辑
+2. 鼠标点击该账号，则可跳转到 `🔐 Password Vault.md` 进行编辑
 
 ![Dashboard](Pasted%20image%2020260603000939.png)
 
@@ -53,7 +53,7 @@
 
 ## 参数说明
 
-### 四、`🔐 密码库`
+### 四、`🔐 Password Vault`
 
 格式如下：
 
@@ -74,7 +74,7 @@ tags: account/database    ← 必须带此标签
 - Note:
 ~~~
 
-### 五、`📈 账号看板`
+### 五、`📈 Account Dashboard`
 
 点击右上角（编辑这个区块）可调整参数：
 
@@ -92,5 +92,5 @@ tags: account/database    ← 必须带此标签
 |------|------|
 | **Password Protection** | Vault 级密码锁，自动锁定保护隐私 |
 | **CustomJS** | 密码自动隐藏 + 一键复制按钮 |
-| **Dataview** | 渲染 `📈 账号看板` |
-| **Homepage** | 启动时自动打开 `📈 账号看板` |
+| **Dataview** | 渲染 `📈 Account Dashboard` |
+| **Homepage** | 启动时自动打开 `📈 Account Dashboard` |

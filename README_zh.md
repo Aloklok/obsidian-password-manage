@@ -33,8 +33,8 @@
 ├── copy-password-buttons.js ← 密码隐藏与复制的脚本
 ├── _templates/
 │   └── account-snippet.md   ← 新增账号的模板
-├── 📈 账号看板.md            ← 看板入口
-└── 🔐 密码库.md              ← 账号密码源文件
+├── 📈 Account Dashboard.md  ← 看板入口
+└── 🔐 Password Vault.md     ← 账号密码源文件
 ```
 
 > 如果你的 Obsidian 中已有 `.obsidian` 文件夹，请将本仓库中的插件文件手动补充进去，**不要直接替换**。
@@ -45,7 +45,7 @@
 
 ### 4. 填写账号密码
 
-打开 `🔐 密码库.md`，在某个分类下按 `Cmd + M`（Mac）/ `Ctrl + M`（Windows），弹出模板选择框后选择 `account-snippet` 回车，自动填入模板：
+打开 `🔐 Password Vault.md`，在某个分类下按 `Cmd + M`（Mac）/ `Ctrl + M`（Windows），弹出模板选择框后选择 `account-snippet` 回车，自动填入模板：
 
 ```
 ##### Account Name
