@@ -78,6 +78,8 @@ tags: account/database    ← 必须带此标签
 
 点击右上角（编辑这个区块）可调整参数：
 
+![Dashboard Parameters](Pasted%20image%2020260603003041.png)
+
 | 参数 | 字段 | 默认值 | 说明 |
 |------|------|--------|------|
 | 按账号名排序 | `ENABLE_SORT` | `true` | 英文按字母排，中文按拼音排 |
