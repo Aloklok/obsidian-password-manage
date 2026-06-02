@@ -54,11 +54,11 @@ Password protection is **disabled by default**. To enable:
 
 Sidebar → Click lock icon → Enable → Set password & auto-lock interval in plugin settings.
 
-## Screenshots
+## Preview
 
-| Dashboard | Password Hidden |
-|-----------|----------------|
-| ![Dashboard](Pasted%20image%2020260602202126.png) | ![Hidden](Pasted%20image%2020260602195156.png) |
+![Dashboard Preview](Pasted%20image%2020260603000939.png)
+
+> For detailed usage instructions, see [USAGE.md](USAGE.md).
 
 ## Plugins
 

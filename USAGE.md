@@ -10,8 +10,8 @@ YourVault/
 ├── copy-password-buttons.js ← Password hiding & copy script
 ├── _templates/
 │   └── 账号片段.md           ← Account template
-├── 📈 账号看板.md            ← Dashboard entry
-└── 🔐 密码库.md              ← Password vault source
+├── 📈 Account Dashboard.md  ← Dashboard entry
+└── 🔐 Password Vault.md     ← Password vault source
 ```
 
 > [!tip] Can't find the .obsidian folder?
@@ -28,7 +28,7 @@ YourVault/
 
 ### 1. Add Accounts
 
-Open `🔐 密码库.md`, place your cursor under a category (e.g. `### ☁️Core & Cloud Services`), press `Cmd + M` (Mac) / `Ctrl + M` (Windows), select `账号片段` from the popup and press Enter:
+Open `🔐 Password Vault.md`, place your cursor under a category (e.g. `### ☁️Core & Cloud Services`), press `Cmd + M` (Mac) / `Ctrl + M` (Windows), select `账号片段` from the popup and press Enter:
 
 ```
 ##### Account Name
@@ -40,9 +40,9 @@ Open `🔐 密码库.md`, place your cursor under a category (e.g. `### ☁️Co
 ### 2. View Dashboard
 
 1. Hover over an account to see its details, click the copy button to copy
-2. Click the account name to jump to `🔐 密码库.md` for editing
+2. Click the account name to jump to `🔐 Password Vault.md` for editing
 
-![[Pasted image 20260602202126.png|495]]
+![[Pasted image 20260603000939.png]]
 
 ### 3. Enable Password Protection
 
@@ -74,7 +74,7 @@ tags: account/database    ← Required tag
 
 ### 5. Dashboard Parameters
 
-Edit the top of `📈 账号看板.md` to adjust:
+Edit the top of `📈 Account Dashboard.md` to adjust:
 
 | Parameter | Field | Default | Description |
 |-----------|-------|---------|-------------|
