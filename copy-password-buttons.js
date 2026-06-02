@@ -35,8 +35,8 @@ class PasswordManager {
             li.classList.add('pdb-item');
             li.innerHTML = '';
 
-            const isPassword = /password/i.test(text);
-            const isAccount = /account/i.test(text);
+            const isPassword = /password|密码/i.test(text);
+            const isAccount = /account|账户/i.test(text);
 
             const parts = text.split(/:|：/);
             if (parts.length < 2) return;
