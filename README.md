@@ -1,71 +1,73 @@
 # Obsidian Password Manager
 
-基于 Obsidian 的个人账号密码管理系统，通过多插件协作实现 **加密存储 + 隐藏显示 + 一键复制**。
+[English](README.md) | [中文](README_zh.md)
 
-## 功能
+Personal account & password management system built with Obsidian, featuring **encrypted storage, hidden display, and one-click copy**.
 
-- 密码自动隐藏为 `••••••••••`，防止窥屏
-- 鼠标悬停任意行，右侧出现复制按钮，一键复制到剪贴板
-- 卡片式看板，按分类展示所有账号，点击跳转编辑
-- Vault 级密码锁保护整个笔记库
+## Features
 
-## 快速开始
+- Passwords automatically hidden as `••••••••••` to prevent shoulder surfing
+- Hover any line to reveal the copy button — one click to copy to clipboard
+- Card-style dashboard grouped by category, click to jump and edit
+- Vault-level password lock to protect the entire notebook
 
-### 1. 新建 Vault（推荐）
+## Quick Start
 
-在 Obsidian 中新建一个 Vault（不要在已有 Vault 中操作，避免文件冲突）。
+### 1. Create a New Vault (Recommended)
 
-### 2. 复制文件
+Create a new vault in Obsidian. **Do not use an existing vault** to avoid file conflicts.
 
-将本仓库内容复制到新建的 Vault 文件夹中：
+### 2. Copy Files
+
+Copy the contents of this repository into your new vault folder:
 
 ```
-你的Vault/
-├── .obsidian/               ← 插件和配置
-├── copy-password-buttons.js ← 密码隐藏与复制的脚本
+YourVault/
+├── .obsidian/               ← Plugins & configs
+├── copy-password-buttons.js ← Password hiding & copy script
 ├── _templates/
-│   └── 账号片段.md           ← 新增账号的模板
-├── 📈 账号看板.md            ← 看板入口
-└── 🔐 密码库.md              ← 账号密码源文件
+│   └── 账号片段.md           ← Account template
+├── 📈 账号看板.md            ← Dashboard entry
+└── 🔐 密码库.md              ← Password vault source
 ```
 
-> 如果你的 Obsidian 中已有 `.obsidian` 文件夹，请将本仓库中的插件文件手动补充进去，**不要直接替换**。
+> If you already have an `.obsidian` folder, manually merge the plugin files into it. **Do not replace** your existing folder.
 
-### 3. 重启 Obsidian
+### 3. Restart Obsidian
 
-重启后插件和配置自动生效。
+Plugins and configs will take effect after restart.
 
-### 4. 填写账号密码
+### 4. Add Your Accounts
 
-打开 `🔐 密码库.md`，在某个分类下按 `Cmd + M`（Mac）/ `Ctrl + M`（Windows），弹出模板选择框后选择 `账号片段` 回车，自动填入模板：
+Open `🔐 密码库.md`, place your cursor under a category (e.g. `### ☁️核心与云服务`), press `Cmd + M` (Mac) / `Ctrl + M` (Windows), select `账号片段` from the popup and press Enter:
 
 ```
-##### 账号名称
+##### Account Name
 - 账户: 
 - 密码: 
 - 备注:
 ```
 
-### 5. 开启密码保护
+### 5. Enable Password Protection
 
-默认密码保护是关闭的。启用方式：
+Password protection is **disabled by default**. To enable:
 
-Obsidian 左侧边栏 → 点击锁图标 → 启用密码保护 → 在插件设置中配置密码和锁定时间。
+Sidebar → Click lock icon → Enable → Set password & auto-lock interval in plugin settings.
 
-## 截图
+## Screenshots
 
-| 看板视图 | 密码隐藏效果 |
-|---------|------------|
-| ![看板](Pasted%20image%2020260602202126.png) | ![密码隐藏](Pasted%20image%2020260602195156.png) |
+| Dashboard | Password Hidden |
+|-----------|----------------|
+| ![Dashboard](Pasted%20image%2020260602202126.png) | ![Hidden](Pasted%20image%2020260602195156.png) |
 
-## 使用的插件
+## Plugins
 
-| 插件 | 作用 |
-|------|------|
-| **Password Protection** | Vault 级密码锁，自动锁定保护隐私 |
-| **CustomJS** | 密码自动隐藏 + 一键复制按钮 |
-| **Dataview** | 渲染卡片式账号看板 |
-| **Homepage** | 启动时自动打开看板 |
+| Plugin | Purpose |
+|--------|---------|
+| **Password Protection** | Vault-level password lock with auto-lock |
+| **CustomJS** | Password hiding + one-click copy button |
+| **Dataview** | Renders card-style account dashboard |
+| **Homepage** | Auto-opens dashboard on startup |
 
 ## License
 
