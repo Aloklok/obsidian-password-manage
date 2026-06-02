@@ -4,18 +4,32 @@
 
 Personal account & password management system built with Obsidian, featuring **encrypted storage, hidden display, and one-click copy**.
 
+---
+
 ## Preview
 
 ![Dashboard Preview](Pasted%20image%2020260603000939.png)
 
 > For detailed usage instructions, see [USAGE.md](USAGE.md).
 
+---
+
 ## Features
 
-- Passwords automatically hidden as `••••••••••` to prevent shoulder surfing
-- Hover any line to reveal the copy button — one click to copy to clipboard
-- Card-style dashboard grouped by category, click to jump and edit
-- Vault-level password lock to protect the entire notebook
+- 🔒 **Password Hiding** — Passwords automatically replaced with `••••••••••`
+- 📋 **One-Click Copy** — Hover any line to reveal the copy button
+- 📊 **Card Dashboard** — Grouped by category, click to jump and edit
+- 🛡️ **Vault Lock** — Password protection for the entire notebook
+
+---
+
+## Table of Contents
+
+- [Quick Start](#quick-start)
+- [Plugins](#plugins)
+- [License](#license)
+
+---
 
 ## Quick Start
 
@@ -60,15 +74,19 @@ Password protection is **disabled by default**. To enable:
 
 Sidebar → Click lock icon → Enable → Set password & auto-lock interval in plugin settings.
 
+---
+
 ## Plugins
 
 | Plugin | Purpose |
 |--------|---------|
-| **Password Protection** | Vault-level password lock with auto-lock |
-| **CustomJS** | Password hiding + one-click copy button (supports EN & CN) |
-| **Dataview** | Renders card-style account dashboard |
-| **Homepage** | Auto-opens dashboard on startup |
+| 🔒 **Password Protection** | Vault-level password lock with auto-lock |
+| ⚡ **CustomJS** | Password hiding + one-click copy button (EN & CN) |
+| 📊 **Dataview** | Renders card-style account dashboard |
+| 🏠 **Homepage** | Auto-opens dashboard on startup |
+
+---
 
 ## License
 
-MIT
+[MIT](LICENSE)
