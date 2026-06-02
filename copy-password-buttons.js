@@ -10,6 +10,7 @@ class PasswordManager {
     invoke() {
         if (this.plugin) {
             this.plugin.registerMarkdownPostProcessor(this.processMarkdown, this);
+            console.log('[PasswordManager] Post-processor registered');
         }
     }
 
@@ -20,39 +21,42 @@ class PasswordManager {
     }
 
     processMarkdown(element, context) {
-        const fileCache = this.app.metadataCache.getFileCache(this.app.vault.getAbstractFileByPath(context.sourcePath));
-        if (!fileCache?.frontmatter?.tags?.includes(“account/database”)) {
-            return;
-        }
+        var fileCache = this.app.metadataCache.getFileCache(
+            this.app.vault.getAbstractFileByPath(context.sourcePath)
+        );
+        if (!fileCache || !fileCache.frontmatter || !fileCache.frontmatter.tags) return;
+        if (!fileCache.frontmatter.tags.includes('account/database')) return;
 
-        const listItems = element.querySelectorAll(“li”);
+        var listItems = element.querySelectorAll('li');
+        console.log('[PasswordManager] ' + context.sourcePath + ' -> ' + listItems.length + ' li');
 
-        listItems.forEach(li => {
+        listItems.forEach(function(li) {
             if (li.classList.contains('pdb-item')) return;
 
-            const text = li.innerText.trim();
+            var text = li.innerText.trim();
+            console.log('[PasswordManager] li: "' + text + '"');
 
             li.classList.add('pdb-item');
             li.innerHTML = '';
 
-            const isPassword = /password|密码/i.test(text);
-            const isAccount = /account|账户/i.test(text);
+            var isPassword = /password|密码/i.test(text);
+            var isAccount = /account|账户/i.test(text);
 
-            const parts = text.split(/:|：/);
+            var parts = text.split(/:|：/);
             if (parts.length < 2) return;
 
-            const label = parts[0].trim() + “:”;
-            const originalText = parts.slice(1).join(':').trim();
+            var label = parts[0].trim() + ':';
+            var originalText = parts.slice(1).join(':').trim();
 
-            let timeoutId = null;
+            var timeoutId = null;
 
             li.classList.add('password-interactive-final');
 
             li.createEl('strong', { cls: 'pdb-label', text: label });
-            const contentWrapper = li.createEl('span', { cls: 'pdb-content-wrapper' });
-            const interactiveSpan = contentWrapper.createEl('span', { cls: 'pdb-text-wrapper' });
-            const buttonContainer = contentWrapper.createEl('span', { cls: 'pdb-copy-btn-container' });
-            const button = buttonContainer.createEl('button', { cls: 'pdb-copy-btn-inline' });
+            var contentWrapper = li.createEl('span', { cls: 'pdb-content-wrapper' });
+            var interactiveSpan = contentWrapper.createEl('span', { cls: 'pdb-text-wrapper' });
+            var buttonContainer = contentWrapper.createEl('span', { cls: 'pdb-copy-btn-container' });
+            var button = buttonContainer.createEl('button', { cls: 'pdb-copy-btn-inline' });
 
             if (!(isPassword || isAccount) || !originalText) {
                 button.style.display = 'none';
@@ -64,8 +68,10 @@ class PasswordManager {
                 interactiveSpan.innerText = originalText;
             }
 
-            li.addEventListener('mouseleave', () => {
-                if (isPassword && originalText) { interactiveSpan.innerText = '••••••••••'; }
+            li.addEventListener('mouseleave', function() {
+                if (isPassword && originalText) {
+                    interactiveSpan.innerText = '••••••••••';
+                }
                 if (timeoutId) {
                     clearTimeout(timeoutId);
                     timeoutId = null;
@@ -73,12 +79,12 @@ class PasswordManager {
                 }
             });
 
-            button.onclick = (e) => {
+            button.onclick = function(e) {
                 e.stopPropagation();
-                navigator.clipboard.writeText(originalText).then(() => {
+                navigator.clipboard.writeText(originalText).then(function() {
                     if (timeoutId) clearTimeout(timeoutId);
                     button.classList.add('is-copied');
-                    timeoutId = setTimeout(() => {
+                    timeoutId = setTimeout(function() {
                         button.classList.remove('is-copied');
                         timeoutId = null;
                     }, 1500);
