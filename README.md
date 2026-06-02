@@ -27,8 +27,8 @@ YourVault/
 ├── copy-password-buttons.js ← Password hiding & copy script
 ├── _templates/
 │   └── 账号片段.md           ← Account template
-├── 📈 账号看板.md            ← Dashboard entry
-└── 🔐 密码库.md              ← Password vault source
+├── 📈 Account Dashboard.md  ← Dashboard entry
+└── 🔐 Password Vault.md     ← Password vault source
 ```
 
 > If you already have an `.obsidian` folder, manually merge the plugin files into it. **Do not replace** your existing folder.
@@ -39,13 +39,13 @@ Plugins and configs will take effect after restart.
 
 ### 4. Add Your Accounts
 
-Open `🔐 密码库.md`, place your cursor under a category (e.g. `### ☁️核心与云服务`), press `Cmd + M` (Mac) / `Ctrl + M` (Windows), select `账号片段` from the popup and press Enter:
+Open `🔐 Password Vault.md`, place your cursor under a category (e.g. `### ☁️Core & Cloud Services`), press `Cmd + M` (Mac) / `Ctrl + M` (Windows), select `账号片段` from the popup and press Enter:
 
 ```
 ##### Account Name
-- 账户: 
-- 密码: 
-- 备注:
+- Account: 
+- Password: 
+- Note:
 ```
 
 ### 5. Enable Password Protection
@@ -65,7 +65,7 @@ Sidebar → Click lock icon → Enable → Set password & auto-lock interval in 
 | Plugin | Purpose |
 |--------|---------|
 | **Password Protection** | Vault-level password lock with auto-lock |
-| **CustomJS** | Password hiding + one-click copy button |
+| **CustomJS** | Password hiding + one-click copy button (supports EN & CN) |
 | **Dataview** | Renders card-style account dashboard |
 | **Homepage** | Auto-opens dashboard on startup |
 
