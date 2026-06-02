@@ -11,6 +11,12 @@
 - 卡片式看板，按分类展示所有账号，点击跳转编辑
 - Vault 级密码锁保护整个笔记库
 
+## 预览
+
+![Dashboard Preview](Pasted%20image%2020260603000939.png)
+
+> 详细使用说明请查看 [USAGE_zh.md](USAGE_zh.md)。
+
 ## 快速开始
 
 ### 1. 新建 Vault（推荐）
@@ -26,7 +32,7 @@
 ├── .obsidian/               ← 插件和配置
 ├── copy-password-buttons.js ← 密码隐藏与复制的脚本
 ├── _templates/
-│   └── account-snippet.md           ← 新增账号的模板
+│   └── account-snippet.md   ← 新增账号的模板
 ├── 📈 账号看板.md            ← 看板入口
 └── 🔐 密码库.md              ← 账号密码源文件
 ```
@@ -39,7 +45,7 @@
 
 ### 4. 填写账号密码
 
-打开 `🔐 密码库.md`，在某个分类下按 `Cmd + M`（Mac）/ `Ctrl + M`（Windows），弹出模板选择框后选择 `账号片段` 回车，自动填入模板：
+打开 `🔐 密码库.md`，在某个分类下按 `Cmd + M`（Mac）/ `Ctrl + M`（Windows），弹出模板选择框后选择 `account-snippet` 回车，自动填入模板：
 
 ```
 ##### Account Name
@@ -53,12 +59,6 @@
 默认密码保护是**关闭的**。启用方式：
 
 Obsidian 左侧边栏 → 点击锁图标 → 启用密码保护 → 在插件设置中配置密码和锁定时间。
-
-## 预览
-
-![Dashboard Preview](Pasted%20image%2020260603000939.png)
-
-> 详细使用说明请查看 [USAGE_zh.md](USAGE_zh.md)。
 
 ## 使用的插件
 

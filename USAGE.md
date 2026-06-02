@@ -42,7 +42,7 @@ Open `🔐 Password Vault.md`, place your cursor under a category (e.g. `### ☁
 1. Hover over an account to see its details, click the copy button to copy
 2. Click the account name to jump to `🔐 Password Vault.md` for editing
 
-![[Pasted image 20260603000939.png]]
+![Dashboard](Pasted%20image%2020260603003041.png)
 
 ### 3. Enable Password Protection
 

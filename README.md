@@ -11,6 +11,12 @@ Personal account & password management system built with Obsidian, featuring **e
 - Card-style dashboard grouped by category, click to jump and edit
 - Vault-level password lock to protect the entire notebook
 
+## Preview
+
+![Dashboard Preview](Pasted%20image%2020260603003041.png)
+
+> For detailed usage instructions, see [USAGE.md](USAGE.md).
+
 ## Quick Start
 
 ### 1. Create a New Vault (Recommended)
@@ -26,7 +32,7 @@ YourVault/
 ├── .obsidian/               ← Plugins & configs
 ├── copy-password-buttons.js ← Password hiding & copy script
 ├── _templates/
-│   └── account-snippet.md           ← Account template
+│   └── account-snippet.md   ← Account template
 ├── 📈 Account Dashboard.md  ← Dashboard entry
 └── 🔐 Password Vault.md     ← Password vault source
 ```
@@ -39,7 +45,7 @@ Plugins and configs will take effect after restart.
 
 ### 4. Add Your Accounts
 
-Open `🔐 Password Vault.md`, place your cursor under a category (e.g. `### ☁️Core & Cloud Services`), press `Cmd + M` (Mac) / `Ctrl + M` (Windows), select `账号片段` from the popup and press Enter:
+Open `🔐 Password Vault.md`, place your cursor under a category (e.g. `### ☁️Core & Cloud Services`), press `Cmd + M` (Mac) / `Ctrl + M` (Windows), select `account-snippet` from the popup and press Enter:
 
 ```
 ##### Account Name
@@ -53,12 +59,6 @@ Open `🔐 Password Vault.md`, place your cursor under a category (e.g. `### ☁
 Password protection is **disabled by default**. To enable:
 
 Sidebar → Click lock icon → Enable → Set password & auto-lock interval in plugin settings.
-
-## Preview
-
-![Dashboard Preview](Pasted%20image%2020260603000939.png)
-
-> For detailed usage instructions, see [USAGE.md](USAGE.md).
 
 ## Plugins
 
