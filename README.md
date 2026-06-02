@@ -4,18 +4,18 @@
 
 Personal account & password management system built with Obsidian, featuring **encrypted storage, hidden display, and one-click copy**.
 
+## Preview
+
+![Dashboard Preview](Pasted%20image%2020260603000939.png)
+
+> For detailed usage instructions, see [USAGE.md](USAGE.md).
+
 ## Features
 
 - Passwords automatically hidden as `••••••••••` to prevent shoulder surfing
 - Hover any line to reveal the copy button — one click to copy to clipboard
 - Card-style dashboard grouped by category, click to jump and edit
 - Vault-level password lock to protect the entire notebook
-
-## Preview
-
-![Dashboard Preview](Pasted%20image%2020260603000939.png)
-
-> For detailed usage instructions, see [USAGE.md](USAGE.md).
 
 ## Quick Start
 
