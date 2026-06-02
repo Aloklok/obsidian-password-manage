@@ -1,0 +1,7 @@
+{
+  "jsFiles": "copy-password-buttons.js",
+  "jsFolder": "",
+  "startupScriptNames": ["PasswordManager"],
+  "registeredInvocableScriptNames": ["PasswordManager"],
+  "rerunStartupScriptsOnFileChange": true
+}

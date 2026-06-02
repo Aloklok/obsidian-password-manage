@@ -1,0 +1,13 @@
+{
+  "renderNullAs": "\\-",
+  "taskCompletionTracking": true,
+  "refreshEnabled": true,
+  "refreshInterval": 2500,
+  "allowHtml": true,
+  "enableInlineDataview": true,
+  "enableDataviewJs": true,
+  "enableInlineDataviewJs": true,
+  "prettyRenderInlineFields": true,
+  "prettyRenderInlineFieldsInLivePreview": true,
+  "dataviewJsKeyword": "dataviewjs"
+}

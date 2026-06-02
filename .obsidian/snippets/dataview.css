@@ -1,0 +1,185 @@
+/* password-cards.css */
+
+/* 1. 【【【 核心布局改动：优化响应式触发点，让布局更舒展 】】】 */
+
+
+.password-dashboard {
+    display: grid;
+    gap: 1.5rem;
+    width: 100%;
+    
+    max-width: 1400px; /* 仍然保留最大宽度，防止在超宽屏上过度拉伸 */
+    margin: auto;      /* 水平居中 */
+}
+
+
+
+/* 2. ---使用 auto-fit 实现真正的响应式布局 --- */
+
+.password-dashboard {
+    grid-template-columns: repeat(auto-fit, minmax(215px, 1fr));
+}
+
+/*3. --- 卡片美化样式 --- */
+
+.password-dashboard .category-card { 
+    background-color: hsla(from var(--card-color-light) h s l / 0.15);
+    border: 1px solid hsla(from var(--card-color-light) h s l / 0.3);
+    border-radius: 16px;
+    padding: 0;
+    transition: all 0.25s cubic-bezier(0.25, 0.8, 0.25, 1);
+    box-shadow: 0 4px 6px -1px rgba(0,0,0,0.07), 0 2px 4px -1px rgba(0,0,0,0.04);
+    min-height: 220px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.password-dashboard .category-card:hover {
+    transform: translateY(-6px) scale(1.02);
+    box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1), 0 4px 6px -2px rgba(0,0,0,0.05);
+    border-color: var(--card-color-dark);
+}
+
+.password-dashboard .category-card h3 { 
+    margin: 0;
+    padding: 1rem 1.5rem;
+    border-bottom: 1px solid hsla(from var(--card-color-light) h s l / 0.3);
+    font-weight: 600;
+    font-size: 1.1em;
+    display: flex;
+    align-items: center;
+    gap: 0.75em;
+    color: var(--card-color-dark);
+    background-color: hsla(from var(--card-color-light) h s l / 0.3);
+}
+
+.password-dashboard .emoji-container {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    font-size: 18px;
+    color: var(--text-on-accent);
+    background-color: var(--card-color-dark);
+}
+
+.password-dashboard .category-card ul { 
+    list-style-type: none; 
+    padding: 1.2rem 1.5rem;
+    margin: 0;
+    flex-grow: 1;
+}
+
+.password-dashboard .category-card li { 
+    padding: 8px 0;
+    border-bottom: 1px solid var(--background-modifier-border-hover);
+}
+.password-dashboard .category-card li:last-child {
+    border-bottom: none;
+}
+
+.password-dashboard .category-card li a.internal-link {
+    text-decoration: none;
+    color: var(--text-secondary);
+    transition: color 0.1s ease;
+    font-size: 0.95em;
+}
+
+.password-dashboard .category-card li a.internal-link:hover {
+    color: var(--text-accent);
+}
+
+/* --- CustomJS 密码交互样式--- */
+
+/* 1. 核心布局 (保持不变) */
+.password-interactive-final {
+    display: flex;
+    align-items: center;
+    padding: 10px 0;
+
+}
+.password-interactive-final:not(.task-list-item) {
+    padding-inline-start:0px !important;
+
+}
+
+/* 2.  */
+.pdb-label {
+    flex-shrink: 0; /* 防止被压缩 */
+    white-space: nowrap; 
+    
+    /* 补充优化：稍微缩小一点字体，让长标签更和谐 */
+    color: var(--text-muted); /* 用柔和的颜色，突出后面的内容 */
+}
+
+
+/* 3. 内容容器 (保持不变) */
+.pdb-content-wrapper {
+    display: flex;
+    align-items: center;
+}
+
+.pdb-text-wrapper {
+    font-family: monospace;
+    margin: 0 8px;
+}
+
+/* 4. 按钮容器 (保持不变) */
+.pdb-copy-btn-container {
+    margin-left: auto;
+    padding-left: 10px;
+}
+
+/* --- 以下是按钮和图标的样式，保持不变 --- */
+
+.pdb-copy-btn-inline {
+    opacity: 1;
+    cursor: pointer;
+    position: relative;
+    border: none !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+}
+.pdb-copy-btn-inline:hover {
+    background-color: var(--background-modifier-hover) !important;
+}
+
+.pdb-copy-btn-inline::before,
+.pdb-copy-btn-inline::after {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    transition: opacity 0.1s ease-in-out;
+    font-size: 16px;
+    color: var(--text-muted);
+}
+.pdb-copy-btn-inline:hover::before {
+    color: var(--text-normal);
+}
+.pdb-copy-btn-inline::before {
+    content: '📋';
+    opacity: 1;
+}
+.pdb-copy-btn-inline.is-copied::before {
+    opacity: 0;
+}
+
+.pdb-copy-btn-inline::after {
+    content: '✓';
+    opacity: 0;
+}
+.pdb-copy-btn-inline.is-copied {
+    background-color: var(--color-green) !important;
+}
+.pdb-copy-btn-inline.is-copied::after {
+    opacity: 1;
+    color: white !important;
+}
